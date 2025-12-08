@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>_pocket press_</title>
+    <link>http://192.168.0.17:1313/</link>
+    <description>Recent content on _pocket press_</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 08 Dec 2025 15:13:30 -0800</lastBuildDate>
+    <atom:link href="http://192.168.0.17:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Woven Into</title>
+      <link>http://192.168.0.17:1313/posts/woven-into/</link>
+      <pubDate>Mon, 08 Dec 2025 15:13:30 -0800</pubDate>
+      <guid>http://192.168.0.17:1313/posts/woven-into/</guid>
+      <description>&lt;p&gt;we made this sweet book about spiders and released it at the portland zine symposium.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>home</title>
+      <link>http://192.168.0.17:1313/about/</link>
+      <pubDate>Mon, 08 Dec 2025 15:01:39 -0800</pubDate>
+      <guid>http://192.168.0.17:1313/about/</guid>
+      <description>&lt;h2 id=&#34;pocket-press&#34;&gt;pocket press&lt;/h2&gt;&#xA;&lt;p&gt;pocket press is a small riso-based art press run out of the kitchen by a couple&#xA;of pals, &lt;a href=&#34;https://brigitgalloyart.com&#34;&gt;brigit galloy&lt;/a&gt; and&#xA;&lt;a href=&#34;http://wwmairs.com&#34;&gt;will mairs&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,4 @@
+baseURL = 'https://pocketpress.ink/'
+languageCode = 'en-us'
+title = '_pocket press_'
+theme = 'archie'

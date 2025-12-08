@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on _pocket press_</title>
+    <link>http://192.168.0.17:1313/posts/</link>
+    <description>Recent content in Posts on _pocket press_</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 08 Dec 2025 15:13:30 -0800</lastBuildDate>
+    <atom:link href="http://192.168.0.17:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Woven Into</title>
+      <link>http://192.168.0.17:1313/posts/woven-into/</link>
+      <pubDate>Mon, 08 Dec 2025 15:13:30 -0800</pubDate>
+      <guid>http://192.168.0.17:1313/posts/woven-into/</guid>
+      <description>&lt;p&gt;we made this sweet book about spiders and released it at the portland zine symposium.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

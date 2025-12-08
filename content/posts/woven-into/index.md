@@ -1,6 +1,6 @@
 +++
 date = '2025-12-08T15:13:30-08:00'
-draft = true
+draft = false
 title = 'Woven Into'
 +++
 

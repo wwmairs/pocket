@@ -2,20 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://10.0.0.237:1313/</loc>
+    <loc>https://pocketpress.ink/</loc>
     <lastmod>2025-12-08T15:13:30-08:00</lastmod>
   </url><url>
-    <loc>http://10.0.0.237:1313/posts/</loc>
+    <loc>https://pocketpress.ink/work/</loc>
     <lastmod>2025-12-08T15:13:30-08:00</lastmod>
   </url><url>
-    <loc>http://10.0.0.237:1313/posts/woven-into/</loc>
+    <loc>https://pocketpress.ink/work/woven-into/</loc>
     <lastmod>2025-12-08T15:13:30-08:00</lastmod>
   </url><url>
-    <loc>http://10.0.0.237:1313/about/</loc>
-    <lastmod>2025-12-08T15:01:39-08:00</lastmod>
+    <loc>https://pocketpress.ink/categories/</loc>
   </url><url>
-    <loc>http://10.0.0.237:1313/categories/</loc>
-  </url><url>
-    <loc>http://10.0.0.237:1313/tags/</loc>
+    <loc>https://pocketpress.ink/tags/</loc>
   </url>
 </urlset>

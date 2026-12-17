@@ -1,7 +1,9 @@
 {{ define "main" }}
   {{ .Content }}
   {{ range site.RegularPages }}
-    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-    {{ .Summary }}
+    <a href="{{ .RelPermalink }}">
+      <h2>{{ .LinkTitle }}</h2>
+      {{ partial "cover-image.html" . }}
+    </a>
   {{ end }}
 {{ end }}

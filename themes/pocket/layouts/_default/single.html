@@ -7,6 +7,12 @@
     <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
   {{ end }}
 
+  {{ range .Resources.ByType "image" | first 1 }}
+    {{ partial "image.html" . }}
+  {{ end }}
   {{ .Content }}
   {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+  {{ range after 1 (.Resources.ByType "image") }}
+    {{ partial "image.html" . }}  
+  {{ end }}
 {{ end }}

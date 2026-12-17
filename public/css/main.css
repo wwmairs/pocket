@@ -1,10 +1,10 @@
 html {
-  --text-color: #222;
-  --bg-color: #9e94a1;
-  --link-color: #00f;
+  --text-color: #ffd3d3;
+  --bg-color: #5c362c;
+  --link-color: #a19df8;
   --bg-1: #d5e946;
   --bg-2: #361603;
-  --text-1: #c4e664;
+  --text-1: #7f3e00;
   --text-1a: #ffe499;
 
   background-color: var(--bg-color);
@@ -45,7 +45,7 @@ header {
 }
 
 header h1 {
-  -webkit-text-stroke: 1px var(--text-color);
+  -webkit-text-stroke: 1px var(--text-1);
 }
 
 header nav {

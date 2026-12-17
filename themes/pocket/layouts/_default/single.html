@@ -11,8 +11,8 @@
     {{ partial "image.html" . }}
   {{ end }}
   {{ .Content }}
-  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
   {{ range after 1 (.Resources.ByType "image") }}
     {{ partial "image.html" . }}  
   {{ end }}
+  <!-- {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }} -->
 {{ end }}
